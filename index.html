@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main-img{
+            height: 400px;
+            width: 400px;
+            border: 1px solid black;
+            border-radius: 20px;
+            box-shadow: 17px 17px 17px 2px rgb(171, 170, 170);
+             display: flex;
+             flex-wrap: wrap;
+             justify-content: center;
+             align-items: center;
+             margin: 20px auto;
+             padding: 5px;
+        }
+        .product{
+            height: 50px;
+            border: 1px solid black;
+           border-radius: 15px;
+           padding: 10px;
+           margin: 5px ;
+        }
+        .container{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin: auto;
+           
+        }
+    </style>
+</head>
+<body>
+    <img src="./img/1.webp" class="main-img" id="main-img"/>
+    <div class="container">
+        <img src="./img/1.webp" class="product" id="product" onclick="imagechange(1)"/>
+         <img src="./img/2.webp" class="product" id="product" onclick="imagechange(2)"/>
+          <img src="./img/3.webp" class="product" id="product" onclick="imagechange(3)"/>
+           <img src="./img/4.webp" class="product" id="product" onclick="imagechange(4)"/>
+            <img src="./img/5.webp" class="product" id="product"onclick="imagechange(5)"/>
+    </div>
+
+    <script>
+        const image = document.getElementById("main-img");
+        function imagechange(num){
+          if(num===1){
+            image.src="./img/1.webp"
+          }
+          
+          else if(num===2){
+            image.src="./img/2.webp" 
+          }
+             else if(num===3){
+            image.src="./img/3.webp" 
+          }
+
+          else if(num===4){
+            image.src="./img/4.webp" 
+          }
+           else if(num===5){
+            image.src="./img/5.webp" 
+          }
+          
+          
+        }
+    </script>
+</body>
+</html>
